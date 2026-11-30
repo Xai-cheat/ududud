@@ -1,0 +1,4 @@
+<resources>
+    <string name="app_name">Tap Social</string>
+    <string name="service_desc">Shares my social links over NFC</string>
+</resources>
